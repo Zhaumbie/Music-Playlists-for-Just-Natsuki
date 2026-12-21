@@ -25,7 +25,7 @@ To be fair, this is a pretty big update.
 ## Features
 
 **Music Playlists** includes:
-- **NEW!** shuffle mode, alphabetical order, specific order, and chaos gremlin mode
+- **NEW!** playlist order (default), alphabetical order, shuffle mode, and full gremlin mode
 - **NEW!** no more need to specify track lengths in `playlist.txt`
 - **NEW!** forget the `playlist.txt` altogether (if you don't care about playback order)
 - your usual support for `.mp3`, `.ogg`, and `.wav`
@@ -58,15 +58,15 @@ Yeah I thought of that. This submod blocks JN's automatic random music changes, 
 
 **Nope!** Not if you're a shuffle maniac.
 
-Now, if you care about the order she plays them in, **then yes. Good news though:** that file's way simpler. Now all you need to do is pile filenames into a .txt and you're done. The included tutorial playlist.txt makes it clear how easy this is. By default she'll play all the songs in your folders in alphabetical order. Supply her with a playlist.txt file, and you can specify:
+Now, if you care about the order she plays them in, **then yes. Good news though:** that file's way simpler. Now all you need to do is pile filenames into a .txt and you're done. The included `tutorial.txt` makes it clear how easy this is. By default she'll play all the songs in your folders in alphabetical order. Supply her with a very simple `playlist.txt` file, and you can specify:
 
-- what order to play the songs in
-- what display name to show
-- which songs you want her to skip
+- playlist order of songs
+- display names of songs (optional)
+- which songs to skip (spoiler alert: by leaving them out of `playlist.txt`)
 
 Why do any of that with a text file? Because Ren'PY 6.99 is *dumber than a sack of wet hammers*, that's why
 
-### What's "Chaos Gremlin Mode"?
+### What's "Full Gremlin Mode"?
 
 :)
 
@@ -115,5 +115,5 @@ Basically, as always, bring receipts.
 - Team Salvato for Doki Doki Literature Club
 - The Just Natsuki Team for their work on Just Natsuki
 - Toffeez_x, who designed the sick submod header I base all mine off of because theirs looked just that good
-- The musicians and sources credited in `custom music/track-licenses.txt`, you folks are the best
+- The musicians and sources credited in `custom_music/track-licenses.txt`, you folks are the best
 - Special thanks to my beta testers: Wowm & Zombie_B
