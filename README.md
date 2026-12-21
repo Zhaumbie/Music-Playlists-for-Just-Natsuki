@@ -114,5 +114,6 @@ Basically, as always, bring receipts.
 
 - Team Salvato for Doki Doki Literature Club
 - The Just Natsuki Team for their work on Just Natsuki
+- Toffeez_x, who designed the sick submod header I base all mine off of because theirs looked just that good
 - The musicians and sources credited in `custom music/track-licenses.txt`, you folks are the best
 - Special thanks to my beta testers: Wowm & Zombie_B
